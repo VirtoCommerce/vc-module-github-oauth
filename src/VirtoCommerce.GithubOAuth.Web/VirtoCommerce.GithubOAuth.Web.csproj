@@ -9,7 +9,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="AspNet.Security.OAuth.GitHub" Version="10.0.0" />
-    <PackageReference Include="VirtoCommerce.Platform.Security" Version="3.1039.3" />
+    <PackageReference Include="VirtoCommerce.Platform.Security" Version="3.1113.0" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\VirtoCommerce.GithubOAuth.Core\VirtoCommerce.GithubOAuth.Core.csproj" />

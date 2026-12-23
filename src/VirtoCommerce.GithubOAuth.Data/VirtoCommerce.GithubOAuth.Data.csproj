@@ -11,9 +11,9 @@
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.9" />
-    <PackageReference Include="VirtoCommerce.Platform.Data" Version="3.1039.3" />
-    <PackageReference Include="VirtoCommerce.Platform.Security" Version="3.1039.3" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.16" />
+    <PackageReference Include="VirtoCommerce.Platform.Data" Version="3.1113.0" />
+    <PackageReference Include="VirtoCommerce.Platform.Security" Version="3.1113.0" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\VirtoCommerce.GithubOAuth.Core\VirtoCommerce.GithubOAuth.Core.csproj" />
